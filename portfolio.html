@@ -1,6 +1,7 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,42 +15,63 @@
 <body class="bg-slate-950 text-gray-200 font-sans">
 
     <!-- Navigation Header -->
-    <header class="bg-slate-900 border-b border-slate-800">
-        <div class="max-w-7xl mx-auto px-6 py-5 flex flex-col md:flex-row justify-between items-center gap-5">
+    <header class="bg-slate-900 border-b border-slate-800 sticky top-0 z-50">
+
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
 
             <h1 class="text-2xl font-bold text-white">
                 Doris<span class="text-blue-500 text-5xl">.</span>
             </h1>
 
-            <nav>
-                <ul class="flex gap-6 text-sm md:text-base">
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn"
+                class="md:hidden text-white text-3xl">
+                ☰
+            </button>
+
+            <!-- Navigation -->
+            <nav id="navigation"
+                class="hidden md:block absolute md:static top-20 left-0 w-full md:w-auto bg-slate-900 md:bg-transparent p-6 md:p-0">
+
+                <ul class="flex flex-col md:flex-row gap-6 text-sm md:text-base">
+
                     <li>
-                        <a href="index.html" class="text-blue-400 font-semibold">
+                        <a href="#home" class="hover:text-blue-400 transition">
                             Home
                         </a>
                     </li>
 
                     <li>
-                        <a href="about.html" class="hover:text-blue-400 transition">
-                            About M
+                        <a href="#about" class="hover:text-blue-400 transition">
+                            About Me
                         </a>
                     </li>
 
                     <li>
-                        <a href="projects.html" class="hover:text-blue-400 transition">
+                        <a href="#projects" class="hover:text-blue-400 transition">
                             Projects
                         </a>
                     </li>
+
+                    <li>
+                        <a href="#contact" class="hover:text-blue-400 transition">
+                            Contact
+                        </a>
+                    </li>
+
                 </ul>
+
             </nav>
 
         </div>
+
     </header>
 
-    <!-- Hero Section -->
+
     <main>
 
-        <section class="max-w-7xl mx-auto px-6 py-20 md:py-28">
+        <!-- Hero Section -->
+        <section id="home" class="max-w-7xl mx-auto px-6 py-20 md:py-28">
 
             <div class="flex flex-col-reverse md:flex-row items-center justify-between gap-12">
 
@@ -82,13 +104,13 @@
                     <!-- Buttons -->
                     <div class="flex flex-wrap justify-center md:justify-start gap-4 mt-8">
 
-                        <a href="projects.html"
-                           class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
+                        <a href="#projects"
+                            class="bg-blue-600 hover:bg-blue-700 text-white px-6 py-3 rounded-lg font-semibold transition">
                             View My Projects
                         </a>
 
-                        <a href="about.html"
-                           class="border border-gray-600 hover:border-blue-500 hover:text-blue-400 px-6 py-3 rounded-lg font-semibold transition">
+                        <a href="#about"
+                            class="border border-gray-600 hover:border-blue-500 hover:text-blue-400 px-6 py-3 rounded-lg font-semibold transition">
                             About Me
                         </a>
 
@@ -96,14 +118,20 @@
 
                 </div>
 
+
                 <!-- Profile Image -->
                 <div class="flex-1 flex justify-center">
 
                     <div class="p-3 bg-slate-800 rounded-2xl border border-slate-700 shadow-2xl">
 
-                        <img src="imageD.jpg.jpeg"
-                             alt="Doris's portfolio image"
-                             class="w-72 h-80 md:w-96 md:h-96 object-cover rounded-xl">
+                        <img id="profileImage"
+                            src="imageD.jpg.jpeg"
+                            alt="Doris's portfolio image"
+                            class="w-72 h-80 md:w-96 md:h-96 object-cover rounded-xl cursor-pointer hover:scale-105 transition duration-300">
+
+                        <p class="text-center text-gray-400 text-sm mt-3">
+                            Click image to enlarge
+                        </p>
 
                     </div>
 
@@ -113,19 +141,20 @@
 
         </section>
 
-        <!-- Skills / Introduction Section -->
-        <section class="bg-slate-900 py-16">
+
+        <!-- About Section -->
+        <section id="about" class="bg-slate-900 py-16">
 
             <div class="max-w-7xl mx-auto px-6">
 
                 <div class="text-center mb-10">
 
                     <p class="text-blue-400 uppercase tracking-widest font-semibold">
-                        My Journey
+                        About Me
                     </p>
 
                     <h2 class="text-3xl font-bold text-white mt-3">
-                        Learning. Building. Growing.
+                        My Journey in Technology
                     </h2>
 
                     <p class="text-gray-400 mt-4 max-w-2xl mx-auto">
@@ -135,39 +164,50 @@
 
                 </div>
 
-                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="max-w-3xl mx-auto bg-slate-800 p-8 rounded-xl border border-slate-700">
 
-                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 transition">
-                        <h3 class="text-xl font-bold text-white mb-3">
-                            Web Development
-                        </h3>
+                    <h3 class="text-2xl font-bold text-white mb-4">
+                        Who I Am
+                    </h3>
 
-                        <p class="text-gray-400">
-                            Learning HTML, CSS, Tailwind CSS, and JavaScript
-                            to create responsive websites.
-                        </p>
-                    </div>
+                    <p class="text-gray-400 leading-relaxed">
+                        My name is Doris Kumah. I am passionate about computer
+                        science, technology and software engineering. I enjoy
+                        learning new technologies, solving problems and building
+                        practical applications.
+                    </p>
 
-                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 transition">
-                        <h3 class="text-xl font-bold text-white mb-3">
-                            Software Engineering
-                        </h3>
+                    <p class="text-gray-400 leading-relaxed mt-4">
+                        My goal is to become a skilled software engineer and
+                        contribute to developing innovative solutions that
+                        make a positive difference.
+                    </p>
 
-                        <p class="text-gray-400">
-                            Exploring software development principles,
-                            problem-solving, and programming.
-                        </p>
-                    </div>
+                    <button onclick="showMoreAbout()"
+                        class="mt-6 bg-blue-600 hover:bg-blue-700 px-6 py-3 rounded-lg text-white transition">
 
-                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 transition">
-                        <h3 class="text-xl font-bold text-white mb-3">
-                            Projects
-                        </h3>
+                        Read More
 
-                        <p class="text-gray-400">
-                            Building practical projects to improve my skills
-                            and gain hands-on experience.
-                        </p>
+                    </button>
+
+                    <div id="moreAbout" class="hidden mt-6 border-t border-slate-700 pt-5">
+
+                        <h4 class="text-white font-bold text-lg mb-3">
+                            My Goals
+                        </h4>
+
+                        <ul class="text-gray-400 space-y-2 list-disc pl-5">
+
+                            <li>Become a professional software engineer.</li>
+
+                            <li>Improve my programming and problem-solving skills.</li>
+
+                            <li>Build useful and innovative applications.</li>
+
+                            <li>Continue learning new technologies.</li>
+
+                        </ul>
+
                     </div>
 
                 </div>
@@ -176,8 +216,224 @@
 
         </section>
 
+
+        <!-- Skills Section -->
+        <section class="max-w-7xl mx-auto px-6 py-20">
+
+            <div class="text-center mb-10">
+
+                <p class="text-blue-400 uppercase tracking-widest font-semibold">
+                    My Journey
+                </p>
+
+                <h2 class="text-3xl font-bold text-white mt-3">
+                    Learning. Building. Growing.
+                </h2>
+
+                <p class="text-gray-400 mt-4">
+                    Click on any card to explore my areas of interest.
+                </p>
+
+            </div>
+
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <!-- Skill 1 -->
+                <button onclick="showSkill('web')"
+                    class="text-left bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 hover:-translate-y-2 transition">
+
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        Web Development
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Learning HTML, CSS, Tailwind CSS, and JavaScript
+                        to create responsive websites.
+                    </p>
+
+                    <p class="text-blue-400 mt-4">
+                        Click to explore →
+                    </p>
+
+                </button>
+
+
+                <!-- Skill 2 -->
+                <button onclick="showSkill('software')"
+                    class="text-left bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 hover:-translate-y-2 transition">
+
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        Software Engineering
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Exploring software development principles,
+                        problem-solving, and programming.
+                    </p>
+
+                    <p class="text-blue-400 mt-4">
+                        Click to explore →
+                    </p>
+
+                </button>
+
+
+                <!-- Skill 3 -->
+                <button onclick="showSkill('projects')"
+                    class="text-left bg-slate-800 p-6 rounded-xl border border-slate-700 hover:border-blue-500 hover:-translate-y-2 transition">
+
+                    <h3 class="text-xl font-bold text-white mb-3">
+                        Projects
+                    </h3>
+
+                    <p class="text-gray-400">
+                        Building practical projects to improve my skills
+                        and gain hands-on experience.
+                    </p>
+
+                    <p class="text-blue-400 mt-4">
+                        Click to explore →
+                    </p>
+
+                </button>
+
+            </div>
+
+
+            <!-- Skill Information Display -->
+            <div id="skillDetails"
+                class="hidden mt-8 bg-slate-800 border border-blue-500 p-8 rounded-xl">
+
+                <h3 id="skillTitle" class="text-2xl font-bold text-white mb-4"></h3>
+
+                <p id="skillDescription" class="text-gray-400 leading-relaxed"></p>
+
+                <button onclick="closeSkill()"
+                    class="mt-5 text-blue-400 hover:text-blue-300">
+
+                    Close ×
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Projects Section -->
+        <section id="projects" class="bg-slate-900 py-16">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <div class="text-center mb-10">
+
+                    <p class="text-blue-400 uppercase tracking-widest font-semibold">
+                        My Work
+                    </p>
+
+                    <h2 class="text-3xl font-bold text-white mt-3">
+                        My Projects
+                    </h2>
+
+                    <p class="text-gray-400 mt-4">
+                        Some of the projects I have been working on.
+                    </p>
+
+                </div>
+
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+
+                        <h3 class="text-xl font-bold text-white">
+                            Personal Portfolio
+                        </h3>
+
+                        <p class="text-gray-400 mt-3">
+                            A responsive personal website showcasing my
+                            background, skills and projects.
+                        </p>
+
+                        <button onclick="showProject('portfolio')"
+                            class="mt-5 text-blue-400 hover:text-blue-300">
+
+                            View Details →
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+
+                        <h3 class="text-xl font-bold text-white">
+                            ParentBridge
+                        </h3>
+
+                        <p class="text-gray-400 mt-3">
+                            An education-focused project designed to
+                            improve communication between parents and schools.
+                        </p>
+
+                        <button onclick="showProject('parent')"
+                            class="mt-5 text-blue-400 hover:text-blue-300">
+
+                            View Details →
+
+                        </button>
+
+                    </div>
+
+
+                    <div class="bg-slate-800 p-6 rounded-xl border border-slate-700">
+
+                        <h3 class="text-xl font-bold text-white">
+                            To-Do List
+                        </h3>
+
+                        <p class="text-gray-400 mt-3">
+                            A task management interface designed to help
+                            users organise their daily activities.
+                        </p>
+
+                        <button onclick="showProject('todo')"
+                            class="mt-5 text-blue-400 hover:text-blue-300">
+
+                            View Details →
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Project Details -->
+                <div id="projectDetails"
+                    class="hidden mt-8 bg-slate-800 border border-blue-500 p-8 rounded-xl">
+
+                    <h3 id="projectTitle" class="text-2xl font-bold text-white"></h3>
+
+                    <p id="projectDescription" class="text-gray-400 mt-4"></p>
+
+                    <button onclick="closeProject()"
+                        class="mt-5 text-blue-400">
+
+                        Close ×
+
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
         <!-- Contact Section -->
-        <section class="max-w-4xl mx-auto px-6 py-20">
+        <section id="contact" class="max-w-4xl mx-auto px-6 py-20">
 
             <div class="text-center mb-10">
 
@@ -195,63 +451,102 @@
 
             </div>
 
-            <form action="#" method="post"
-                  class="bg-slate-900 border border-slate-800 p-8 rounded-2xl shadow-xl space-y-6">
+
+            <form id="contactForm"
+                class="bg-slate-900 border border-slate-800 p-8 rounded-2xl shadow-xl space-y-6">
 
                 <div>
+
                     <label for="name" class="block mb-2 font-medium text-gray-300">
                         Full Name
                     </label>
 
-                    <input type="text" id="name" name="name"
-                           required minlength="2"
-                           placeholder="Enter your full name"
-                           class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="text" id="name" required minlength="2"
+                        placeholder="Enter your full name"
+                        class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+
                 </div>
 
+
                 <div>
+
                     <label for="email" class="block mb-2 font-medium text-gray-300">
                         Email Address
                     </label>
 
-                    <input type="email" id="email" name="email"
-                           required
-                           placeholder="Enter your email"
-                           class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="email" id="email" required
+                        placeholder="Enter your email"
+                        class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+
                 </div>
 
+
                 <div>
+
                     <label for="subject" class="block mb-2 font-medium text-gray-300">
                         Subject
                     </label>
 
-                    <input type="text" id="subject" name="subject"
-                           required
-                           placeholder="Message subject"
-                           class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+                    <input type="text" id="subject" required
+                        placeholder="Message subject"
+                        class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500">
+
                 </div>
 
+
                 <div>
+
                     <label for="message" class="block mb-2 font-medium text-gray-300">
                         Your Message
                     </label>
 
-                    <textarea id="message" name="message"
-                              rows="5" required minlength="10"
-                              placeholder="Write your message here..."
-                              class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+                    <textarea id="message" rows="5" required minlength="10"
+                        placeholder="Write your message here..."
+                        class="w-full bg-slate-800 border border-slate-700 rounded-lg p-3 text-white focus:outline-none focus:ring-2 focus:ring-blue-500"></textarea>
+
                 </div>
 
+
                 <button type="submit"
-                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition">
+                    class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 rounded-lg transition">
+
                     Send Message
+
                 </button>
+
+
+                <!-- Success Message -->
+                <div id="successMessage"
+                    class="hidden bg-green-900 border border-green-500 text-green-300 p-4 rounded-lg">
+
+                    Your message has been submitted successfully!
+
+                </div>
 
             </form>
 
         </section>
 
     </main>
+
+
+    <!-- Image Preview Modal -->
+    <div id="imageModal"
+        class="hidden fixed inset-0 bg-black bg-opacity-90 z-[100] flex items-center justify-center p-5">
+
+        <button onclick="closeImage()"
+            class="absolute top-6 right-8 text-white text-4xl">
+
+            &times;
+
+        </button>
+
+        <img src="imageD.jpg.jpeg"
+            alt="Doris enlarged profile"
+            class="max-w-full max-h-[85vh] rounded-xl">
+
+    </div>
+
 
     <!-- Footer -->
     <footer class="bg-slate-900 border-t border-slate-800 py-6">
@@ -266,9 +561,240 @@
                 Designed and built with passion for software engineering.
             </p>
 
+            <button onclick="scrollToTop()"
+                class="mt-4 text-blue-400 hover:text-blue-300">
+
+                Back to Top ↑
+
+            </button>
+
         </div>
 
     </footer>
 
+
+
+    <!-- JavaScript Interactivity -->
+    <script>
+
+        // Mobile Navigation
+        const menuBtn = document.getElementById("menuBtn");
+
+        const navigation = document.getElementById("navigation");
+
+        menuBtn.addEventListener("click", function () {
+
+            navigation.classList.toggle("hidden");
+
+            if (navigation.classList.contains("hidden")) {
+
+                menuBtn.innerHTML = "☰";
+
+            } else {
+
+                menuBtn.innerHTML = "✕";
+
+            }
+
+        });
+
+
+        // Close mobile menu after clicking a link
+        document.querySelectorAll("#navigation a").forEach(function(link) {
+
+            link.addEventListener("click", function() {
+
+                navigation.classList.add("hidden");
+
+                menuBtn.innerHTML = "☰";
+
+            });
+
+        });
+
+
+        // About Me Read More
+        function showMoreAbout() {
+
+            const moreAbout = document.getElementById("moreAbout");
+
+            moreAbout.classList.toggle("hidden");
+
+        }
+
+
+        // Skills Information
+        function showSkill(skill) {
+
+            const details = document.getElementById("skillDetails");
+
+            const title = document.getElementById("skillTitle");
+
+            const description = document.getElementById("skillDescription");
+
+
+            const skills = {
+
+                web: {
+
+                    title: "Web Development",
+
+                    description: "I am developing my skills in HTML, CSS, Tailwind CSS and JavaScript. My focus is on creating responsive, attractive and user-friendly websites."
+
+                },
+
+                software: {
+
+                    title: "Software Engineering",
+
+                    description: "I am learning software engineering concepts, programming principles, logical thinking, problem-solving and how to develop useful software applications."
+
+                },
+
+                projects: {
+
+                    title: "Practical Projects",
+
+                    description: "I enjoy applying what I learn by building practical projects. Each project helps me improve my coding skills, understand new concepts and gain experience."
+
+                }
+
+            };
+
+
+            title.textContent = skills[skill].title;
+
+            description.textContent = skills[skill].description;
+
+            details.classList.remove("hidden");
+
+            details.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        }
+
+
+        function closeSkill() {
+
+            document.getElementById("skillDetails").classList.add("hidden");
+
+        }
+
+
+        // Projects Information
+        function showProject(project) {
+
+            const details = document.getElementById("projectDetails");
+
+            const title = document.getElementById("projectTitle");
+
+            const description = document.getElementById("projectDescription");
+
+
+            const projects = {
+
+                portfolio: {
+
+                    title: "Personal Portfolio",
+
+                    description: "This portfolio website presents my professional background, technical interests, skills and software engineering journey. It is built using HTML, Tailwind CSS and JavaScript."
+
+                },
+
+                parent: {
+
+                    title: "ParentBridge",
+
+                    description: "ParentBridge is an education innovation project aimed at improving communication and collaboration between parents and educational institutions."
+
+                },
+
+                todo: {
+
+                    title: "To-Do List Application",
+
+                    description: "A task management project that helps users organise their daily activities, set priorities and manage their tasks."
+
+                }
+
+            };
+
+
+            title.textContent = projects[project].title;
+
+            description.textContent = projects[project].description;
+
+            details.classList.remove("hidden");
+
+            details.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        }
+
+
+        function closeProject() {
+
+            document.getElementById("projectDetails").classList.add("hidden");
+
+        }
+
+
+        // Profile Image Preview
+        document.getElementById("profileImage").addEventListener("click", function() {
+
+            document.getElementById("imageModal").classList.remove("hidden");
+
+        });
+
+
+        function closeImage() {
+
+            document.getElementById("imageModal").classList.add("hidden");
+
+        }
+
+
+        // Close image preview when clicking outside the image
+        document.getElementById("imageModal").addEventListener("click", function(event) {
+
+            if (event.target === this) {
+
+                closeImage();
+
+            }
+
+        });
+
+
+        // Contact Form Submission
+        document.getElementById("contactForm").addEventListener("submit", function(event) {
+
+            event.preventDefault();
+
+            const successMessage = document.getElementById("successMessage");
+
+            successMessage.classList.remove("hidden");
+
+            this.reset();
+
+            successMessage.scrollIntoView({ behavior: "smooth", block: "nearest" });
+
+        });
+
+
+        // Back to Top
+        function scrollToTop() {
+
+            window.scrollTo({
+
+                top: 0,
+
+                behavior: "smooth"
+
+            });
+
+        }
+
+    </script>
+
 </body>
+
 </html>
